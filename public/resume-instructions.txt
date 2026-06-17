@@ -1,0 +1,15 @@
+HOW TO ADD YOUR RESUME
+=======================
+
+The "Resume" button in the Hero section links to:  /resume.pdf
+
+To make it work:
+  1. Name your resume file exactly:  resume.pdf
+  2. Place it directly inside the `public/` folder (same level as this
+     file), i.e.  public/resume.pdf
+
+That's it — no code changes needed. The button already points to that
+exact path and will download your file as soon as it's there.
+
+Until you add it, the button will simply show a 404 if clicked, so add
+your resume before you deploy or share the link.
